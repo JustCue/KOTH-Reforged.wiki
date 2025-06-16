@@ -30,3 +30,30 @@
 > 
 > ### **1.5) STREAM SNIPING:**
 > Using a person’s stream and the information you gain from it to gain a tactical advantage or to troll them, kill them etc is strictly forbidden and will result in a ban.
+> ### **1.6) GHOSTING/META GAMING:**
+> Sharing information on your own teammates or using shared information on your friends’ teammates to gain a tactical advantage is forbidden and will result in a possible ban.
+> 
+> ### **1.7) SPAMMING:**
+> Repeating the same message three or more times in a row or flooding the chat with three or more short messages in a row is not tolerated.
+>  
+> ### **1.8) PROHIBITED MESSAGES, LINKS & VC:**
+> Racism, homo- and/or transphobia, pornographic links, advertising another discord or server, linking, or talking about disturbing content is strictly forbidden and will result in long terms bans. Toxicity, harassment, name calling, sexism, derogatory remarks, directed excessive profanity, vulgarities, insults and hate speech and anything as such are all not tolerated and will lead to possible bans as well. 
+> 
+> ### **1.9) EXPLOITING:**
+> The use of a bug or a glitch, or the use of elements within the game in a manner not intended by us, in a way that gives a substantial unfair advantage is not tolerated and will result in long term bans. 
+>  
+> ### **2.0) CHEATING:**
+> Using external injectable or executable software to gain an advantage such as aimbot, ESP, no recoil, speed-hacks etc will result in immediate bans.
+> 
+> ### **2.1) BAN EVADING:**
+> Evading a ban (Cheating/Exploiting, Severe Trolling, etc) you have received by using an alternate account or platform to join back will result in permanent bans on all accounts involved.
+> 
+> ### **2.2) INAPPROPRIATE OR PROHIBITED NAMES:**
+> Any in-game names that are invisible, enlarged and or have any racial slurs or offensive words within them are strictly forbidden and we will ask you to change your name. Failure to change your name will result in a ban until you have changed your name, where you can appeal with evidence of the name change on our discord.
+> We are unable to list all the possible rules that should be followed and thus we urge you strongly to use your common sense where possible before performing a questionable action.
+> 
+> Ban appeals for permanent bans are not something we are prioritizing at the moment. But will be part of this project once the 1.0 update comes out. Temporary bans are allowed to be appealed.
+> 
+> Staff have final say in all instances and will be looking at everything objectively.
+> 
+> If you wish to report staff abuse, please contact the staff manager or any member of the senior management team***
