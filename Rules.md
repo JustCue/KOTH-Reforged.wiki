@@ -50,6 +50,7 @@
 > 
 > ### **2.2) INAPPROPRIATE OR PROHIBITED NAMES:**
 > Any in-game names that are invisible, enlarged and or have any racial slurs or offensive words within them are strictly forbidden and we will ask you to change your name. Failure to change your name will result in a ban until you have changed your name, where you can appeal with evidence of the name change on our discord.
+>
 > We are unable to list all the possible rules that should be followed and thus we urge you strongly to use your common sense where possible before performing a questionable action.
 > 
 > Ban appeals for permanent bans are not something we are prioritizing at the moment. But will be part of this project once the 1.0 update comes out. Temporary bans are allowed to be appealed.
