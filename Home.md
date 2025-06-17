@@ -1,1 +1,1 @@
-[Server Rules](https://github.com/JustCue/KOTH-Reforged/wiki/Rule
+[Server Rules](https://github.com/JustCue/KOTH-Reforged/wiki/Rules)
