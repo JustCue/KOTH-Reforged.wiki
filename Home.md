@@ -1,1 +1,1 @@
-Welcome to the KOTH-Reforged wiki!
+[Server Rules](https://github.com/JustCue/KOTH-Reforged/wiki/Rule
